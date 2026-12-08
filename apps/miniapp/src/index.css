@@ -1,0 +1,66 @@
+@import './styles/base.css';
+
+:root {
+  color-scheme: light;
+  /* Max content width: on unfolded foldables or tablets, the phone layout stays centered */
+  --app-max: 480px;
+  /* Default horizontal padding (same as TDS Top and ListRow) */
+  --gutter: 24px;
+}
+
+/* Stop iOS landscape and some Android WebViews from inflating text size */
+html {
+  /*
+   * Space under the tab bar and buttons. The iOS home indicator is a thin line 8px above the bottom, so the full 34px is not needed.
+   * Subtract 14px that may safely overlap it (0 on Android, where --app-safe-bottom is 0).
+   */
+  --bar-safe: max(0px, calc(var(--app-safe-bottom, 0px) - 14px));
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  /* Allow scrolling only; block pinch and double-tap zoom (together with src/lib/noZoom.ts) */
+  touch-action: manipulation;
+}
+
+body {
+  touch-action: pan-x pan-y;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  /* No min-width, so narrow devices (e.g. a 280px foldable cover screen) do not scroll horizontally */
+  min-width: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  /* TDS paints body white; override it so no white bands show at the top or bottom */
+  background: #f2f4f6 !important;
+}
+
+#root {
+  display: block;
+  width: 100%;
+  max-width: var(--app-max);
+  min-height: 100vh;
+  margin: 0 auto;
+  background: #f2f4f6;
+}
+
+/* On wide screens (unfolded foldables, tablets, PCs), darken the sides and center the content */
+@media (min-width: 520px) {
+  html,
+  body {
+    /* TDS paints body white, so override with !important */
+    background: #e5e8eb !important;
+  }
+}
+
+/* Slightly smaller side padding on narrow devices, to give text more room */
+@media (max-width: 340px) {
+  :root {
+    --gutter: 20px;
+  }
+}

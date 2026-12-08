@@ -1,0 +1,37 @@
+{
+  "name": "taekbae-eodijjeum-miniapp",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "build:tracker": "npm --prefix ../../packages/tracker run build",
+    "predev": "npm run build:tracker",
+    "dev": "vite",
+    "prebuild": "npm run build:tracker",
+    "build": "tsc -b && vite build && ait build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "deploy": "ait deploy"
+  },
+  "dependencies": {
+    "@apps-in-toss/web-framework": "3.11.0",
+    "@emotion/react": "^11.14.0",
+    "@taekbae-eodijjeum/tracker": "file:../../packages/tracker",
+    "@toss/tds-colors": "^0.1.0",
+    "@toss/tds-mobile": "^2.5.1",
+    "@toss/tds-mobile-ait": "^2.5.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@apps-in-toss/devtools": "^3.11.0",
+    "@types/node": "^26.6.6",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  },
+  "license": "MIT"
+}

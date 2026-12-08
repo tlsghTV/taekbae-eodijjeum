@@ -1,0 +1,70 @@
+.tabbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  max-width: var(--app-max, 480px);
+  margin: 0 auto;
+  padding-bottom: var(--bar-safe, 0px);
+  background: #ffffff;
+  border-top: 1px solid #e5e8eb;
+}
+
+.tabbar-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-height: 54px;
+  padding: 7px 0 5px;
+  border: 0;
+  background: none;
+  color: #8b95a1; /* grey500, so unselected tabs stay readable */
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.tabbar-item.is-active {
+  color: #191f28; /* grey900 */
+}
+
+.tabbar-item:active .tabbar-icon {
+  transform: scale(0.92);
+}
+
+.tabbar-icon {
+  position: relative;
+  display: inline-flex;
+  transition: transform 0.1s ease;
+}
+
+.tabbar-dot {
+  position: absolute;
+  top: -1px;
+  right: -3px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #f04452; /* red500 */
+  border: 1.5px solid #ffffff;
+}
+
+.tabbar-label {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* Screens with the tab bar reserve only its height (54) plus card spacing (12), so the last card is not followed by a large gap */
+.screen.with-tabbar {
+  padding-bottom: calc(66px + var(--bar-safe, 0px));
+}
+
+/* Hide the tab bar while typing, so the phone does not push it above the keyboard over the input (src/lib/keyboard.ts) */
+.kb-open .tabbar {
+  display: none;
+}

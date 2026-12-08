@@ -1,0 +1,37 @@
+.cb-guide {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0 12px 12px;
+  padding: 24px 20px 20px;
+  border-radius: 24px;
+  background: #ffffff;
+  word-break: keep-all;
+}
+
+.cb-guide-text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cb-guide-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+.cb-guide-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Left-aligned: centered small text makes ragged line starts */
+.cb-guide-note {
+  padding-top: 12px;
+  border-top: 1px solid #e5e8eb;
+  line-height: 1.6;
+}

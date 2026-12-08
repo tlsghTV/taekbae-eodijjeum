@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="335" height="200" viewBox="0 0 335 200" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+  <!-- 아이폰: 더보기 → 홈 화면에 추가 → 안내대로 추가하면 홈 화면에 아이콘 -->
+  <rect width="335" height="200" rx="20" fill="#F2F4F6"/>
+  <circle cx="19" cy="22" r="9" fill="#3182F6"/><text x="19" y="26.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text><text x="33" y="26.5" font-size="12" font-weight="700" fill="#333D4B">더보기</text><rect x="10" y="40" width="101" height="148" rx="14" fill="#FFFFFF"/>
+  <path d="M10 54 a14 14 0 0 1 14 -14 h73 a14 14 0 0 1 14 14 v20 h-101 z" fill="#F9FAFB"/>
+  <circle cx="78" cy="57" r="15" fill="#3182F6" fill-opacity="0.12"/>
+  <circle cx="78" cy="57" r="10.5" fill="#FFFFFF" stroke="#3182F6" stroke-width="2"/>
+  <circle cx="73.5" cy="57" r="1.7" fill="#333D4B"/><circle cx="78" cy="57" r="1.7" fill="#333D4B"/><circle cx="82.5" cy="57" r="1.7" fill="#333D4B"/>
+  <path d="M96 53 l8 8 M104 53 l-8 8" stroke="#B0B8C1" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="20" y="88" width="54" height="9" rx="4.5" fill="#E5E8EB"/>
+  <rect x="20" y="106" width="81" height="38" rx="8" fill="#F2F4F6"/>
+  <rect x="20" y="154" width="64" height="8" rx="4" fill="#F2F4F6"/>
+  <rect x="20" y="168" width="44" height="8" rx="4" fill="#F2F4F6"/>
+<circle cx="126" cy="22" r="9" fill="#3182F6"/><text x="126" y="26.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text><text x="140" y="26.5" font-size="12" font-weight="700" fill="#333D4B">메뉴 고르기</text><rect x="117" y="40" width="101" height="148" rx="14" fill="#E5E8EB"/>
+  <path d="M117 104 a14 14 0 0 1 14 -14 h73 a14 14 0 0 1 14 14 v70 a14 14 0 0 1 -14 14 h-73 a14 14 0 0 1 -14 -14 z" fill="#FFFFFF"/>
+  <rect x="155.5" y="97" width="24" height="4" rx="2" fill="#D1D6DB"/>
+  <text x="129" y="123" font-size="12" fill="#8B95A1">공유하기</text>
+  <rect x="122" y="133" width="91" height="27" rx="8" fill="#E8F3FF" stroke="#3182F6" stroke-width="1.5"/>
+  <text x="129" y="151" font-size="12" font-weight="700" fill="#191F28">홈 화면에 추가</text>
+  <text x="129" y="179" font-size="12" fill="#8B95A1">신고하기</text>
+<circle cx="233" cy="22" r="9" fill="#3182F6"/><text x="233" y="26.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text><text x="247" y="26.5" font-size="12" font-weight="700" fill="#333D4B">안내대로 추가</text><rect x="224" y="40" width="101" height="148" rx="14" fill="#DCE7F7"/><rect x="235" y="54" width="23" height="23" rx="6.5" fill="#FFFFFF" fill-opacity="0.7"/><rect x="263" y="54" width="23" height="23" rx="6.5" fill="#FFFFFF" fill-opacity="0.7"/><rect x="291" y="54" width="23" height="23" rx="6.5" fill="#FFFFFF" fill-opacity="0.7"/><rect x="235" y="88" width="23" height="23" rx="6.5" fill="#FFFFFF" fill-opacity="0.7"/><rect x="263" y="88" width="23" height="23" rx="6.5" fill="#FFFFFF" fill-opacity="0.7"/><rect x="291" y="88" width="23" height="23" rx="6.5" fill="#FFFFFF" fill-opacity="0.7"/><rect x="235" y="122" width="23" height="23" rx="6.5" fill="#FFFFFF" fill-opacity="0.7"/><rect x="260" y="119" width="29" height="29" rx="9" fill="none" stroke="#3182F6" stroke-width="2"/><rect x="263" y="122" width="23" height="23" rx="6.5" fill="#3182F6"/><path d="M268.9 130.7 L274.5 127.9 L280.1 130.7 V137.1 L274.5 139.9 L268.9 137.1 Z M268.9 130.7 L274.5 133.5 L280.1 130.7 M274.5 133.5 V139.9" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/><rect x="291" y="122" width="23" height="23" rx="6.5" fill="#FFFFFF" fill-opacity="0.7"/><text x="274.5" y="172" font-size="12" font-weight="700" fill="#191F28" text-anchor="middle">택배 어디쯤?</text>
+</svg>

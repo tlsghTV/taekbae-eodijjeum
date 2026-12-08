@@ -1,0 +1,55 @@
+/**
+ * Design tokens. This file is the single source of truth for values.
+ * Other docs refer to this file instead of repeating values.
+ * These are neutral defaults, not an official TDS spec. Project-specific values
+ * (including tokens from Figma) always take precedence. Edit this file
+ * as needed.
+ */
+
+:root {
+  /* Text: neutral grayscale. Never pure #000 (except --dim below). */
+  --color-text-strong: #191f28; /* titles, amounts, key numbers */
+  --color-text-default: #333d4b; /* body, list titles */
+  --color-text-subtle: #4e5968; /* descriptions, subtitles, metadata */
+  --color-text-hint: #8b95a1; /* placeholders, timestamps, weak hints */
+  --color-text-disabled: #b0b8c1; /* disabled, decorative labels */
+  --color-text-inverse: #ffffff; /* text on brand-colored surfaces */
+
+  /* Backgrounds */
+  --color-bg: #ffffff; /* default background */
+  --color-bg-canvas: #f2f4f6; /* gray canvas background */
+
+  /* Status colors (not an official spec) */
+  --color-danger: #f04452; /* danger, error */
+  --color-success: #03b26c; /* success, done */
+  --color-warning: #fe9800; /* warning */
+
+  /* Brand accent: a neutral default. Replace with your brand color. */
+  --brand-primary: #191f28;
+
+  /* Type scale: pick sizes from these 6 steps only. Use weights 400-700 only. */
+  --font-size-display: 28px; /* display / hero (adjustable within 26-32px) */
+  --font-weight-display: 700;
+  --font-size-title: 20px; /* Title */
+  --font-weight-title: 700;
+  --font-size-subtitle: 15px; /* subtitle */
+  --font-weight-subtitle: 600;
+  --font-size-body: 17px; /* body */
+  --font-weight-body: 400;
+  --font-size-body-small: 15px; /* small body */
+  --font-weight-body-small: 400;
+  --font-size-caption: 13px; /* caption (metadata and secondary labels only) */
+  --font-weight-caption: 400;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  /* Full-screen overlay only: the one exception to "no #000". It is not a text or background color,
+     so it causes no contrast issues (use only for dims behind dialogs and sheets). */
+  --dim: rgba(0, 0, 0, 0.4);
+}

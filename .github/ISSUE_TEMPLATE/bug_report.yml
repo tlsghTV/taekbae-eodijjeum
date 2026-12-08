@@ -1,0 +1,38 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. **Do not include real tracking numbers, names, phone numbers or addresses.**
+        Use made-up numbers. For security issues, use "Report a vulnerability" in the Security tab instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - packages/tracker
+        - apps/miniapp
+        - docs
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run `npm run dev` with an empty VITE_TRACKING_API_URL (demo mode)
+        2. ...
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: Node 24, Chrome 140, demo mode

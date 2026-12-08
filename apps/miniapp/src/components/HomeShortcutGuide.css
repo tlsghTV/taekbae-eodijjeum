@@ -1,0 +1,55 @@
+.hs-guide {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0 12px 12px;
+  padding: 24px 20px 8px;
+  border-radius: 24px;
+  background: #ffffff;
+  word-break: keep-all;
+}
+
+.hs-guide-desc {
+  margin-top: -8px;
+}
+
+.hs-guide-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+.hs-guide-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hs-guide-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.hs-guide-num {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: #e8f3ff; /* blue50 */
+  color: #3182f6; /* blue500 */
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 22px;
+  text-align: center;
+}
+
+.hs-guide-actions {
+  display: flex;
+  justify-content: center;
+}

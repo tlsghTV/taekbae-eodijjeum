@@ -1,0 +1,68 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+build/
+*.ait
+*.tsbuildinfo
+.ait-design-guide-failed
+
+# Environment files and secrets: never commit real values
+.env
+.env.*
+!.env.example
+*.local
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
+serviceAccount*.json
+*service-account*.json
+google-services.json
+GoogleService-Info.plist
+firebase-debug.log
+.firebase/
+.firebaserc
+.vercel/
+.wrangler/
+.netlify/
+
+# Server code is intentionally not part of this repository
+server/
+functions/
+api/
+
+# Logs and local data
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.sqlite
+*.sqlite-*
+
+# Screenshots and captures (may contain personal data)
+screenshots/
+Screenshot*
+스크린샷*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.sw?
+
+# AI assistant local settings
+.claude/
+.mcp.json

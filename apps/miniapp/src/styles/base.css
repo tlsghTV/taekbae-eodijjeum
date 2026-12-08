@@ -1,0 +1,51 @@
+/* No Tossface CDN import: the TDS font stack (Toss Product Sans → Tossface) is used as-is */
+@import "./tokens.css";
+
+/* The font URL pins a version (@1.6.1); an unversioned URL would change deployed fonts when upstream changes.
+   If the CDN is blocked, it silently falls back to the system emoji font.
+   Loading from the jsdelivr CDN in the Toss app WebView was verified (2026-10-14, iOS and Android).
+   Verify in your own app on a real device. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  /* font-family is set by TDS */
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  letter-spacing: 0;
+  color: var(--color-text-default);
+  background: var(--color-bg);
+}
+
+/* Class for emoji inside text. Even though the Tossface stack
+   is already first, use it when an emoji must render like an icon. */
+.tf {
+  font-family: "Tossface", sans-serif;
+  font-style: normal;
+}
+
+/* Make the background fill the viewport, so short content does not
+   leave a white gap. Browsers that support dvh use the second declaration. */
+.canvas {
+  min-height: 100vh;
+  /* biome-ignore lint/suspicious/noDuplicateProperties: vh fallback for browsers without dvh; intentional override order */
+  min-height: 100dvh;
+}
+
+/* Small utilities */
+.text-hint {
+  color: var(--color-text-hint);
+}
+
+.text-inverse {
+  color: var(--color-text-inverse);
+}
+
+.bg-canvas {
+  background: var(--color-bg-canvas);
+}

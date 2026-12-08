@@ -1,0 +1,83 @@
+/* Fonts and colors come from TDS (TDSMobileAITProvider). This file only handles layout. */
+
+/* Push every screen below the Toss navigation bar (value set in src/lib/safeTop.ts) */
+#root {
+  padding-top: var(--nav-top, 0px);
+}
+
+.screen {
+  min-height: calc(100vh - var(--nav-top, 0px));
+  min-height: calc(100dvh - var(--nav-top, 0px));
+  /* White cards per topic on a gray background */
+  background: var(--color-bg-canvas);
+  /* Reserve only the height of the fixed bottom button (about 56px plus padding) */
+  padding-bottom: calc(96px + var(--bar-safe, 0px));
+}
+
+/* On very narrow screens (e.g. foldable cover screens) two bottom buttons stack vertically, so reserve more */
+@media (max-width: 340px) {
+  .screen {
+    padding-bottom: calc(160px + var(--bar-safe, 0px));
+  }
+}
+
+/*
+ * Bottom spacing uses a single variable, --app-safe-bottom, set by src/lib/safeTop.ts.
+ * TDS uses both the SDK value (--toss-safe-area-bottom) and the browser env() value, which left
+ * an empty gap the height of the Android navigation bar. Both are overridden here.
+ */
+body {
+  --toss-safe-area-bottom: var(--app-safe-bottom, 0px) !important;
+}
+
+/* Bottom padding that TDS's bottom CTA sets inline: keep 20px from the bottom on every device
+   (the iOS home indicator reaches about 13px from the bottom, so 20px does not overlap) */
+[style*='--bottom-cta-padding-bottom'] {
+  --bottom-cta-padding-bottom: max(var(--bar-safe, 0px), 20px) !important;
+}
+
+/* Center the fixed bottom CTA (TDS FixedBottomCTA) at content width so it does not stretch on wide screens */
+.tds-mobile-bottom-cta--b__content {
+  max-width: var(--app-max);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* One topic = one card. Cards are separated by the gray background only (no dividers) */
+.card {
+  --gutter: 20px; /* horizontal padding inside cards */
+  margin: 0 12px 12px;
+  padding: 8px 0;
+  overflow: hidden;
+  border-radius: 24px;
+  background: #ffffff;
+}
+
+.card-body {
+  padding: 16px var(--gutter);
+}
+
+/* Small heading inside a card (a lighter alternative to TDS ListHeader) */
+.card-title {
+  margin: 0;
+  padding: 16px var(--gutter) 4px;
+  color: #191f28;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.section-gap {
+  height: 12px;
+}
+
+/* Small note placed outside cards, on the gray background */
+.canvas-note {
+  padding: 8px calc(var(--gutter) + 4px) 0;
+  word-break: keep-all;
+}
+
+/* Show the focus ring for keyboard navigation only, not for taps */
+button:focus:not(:focus-visible) {
+  outline: none;
+}

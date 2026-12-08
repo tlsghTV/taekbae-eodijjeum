@@ -1,0 +1,16 @@
+{
+  "name": "taekbae-eodijjeum",
+  "private": true,
+  "license": "MIT",
+  "description": "Parcel-tracking mini-app for Apps in Toss, plus a reusable Korean parcel tracking toolkit.",
+  "scripts": {
+    "setup": "npm ci --prefix packages/tracker && npm ci --prefix apps/miniapp",
+    "test": "npm test --prefix packages/tracker",
+    "build": "npm run build --prefix apps/miniapp",
+    "lint": "npm run lint --prefix apps/miniapp",
+    "dev": "npm run dev --prefix apps/miniapp"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
